@@ -50,6 +50,6 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- quote:start -->
 
-> 面试造航母，工作拧螺丝
+> 高度不够看到的都是问题，格局太小纠结的都是鸡毛蒜皮
 
 <!-- quote:end -->
