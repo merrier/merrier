@@ -50,6 +50,6 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- quote:start -->
 
-> 但行好事，莫问前程
+> 面试造航母，工作拧螺丝
 
 <!-- quote:end -->
