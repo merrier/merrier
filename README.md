@@ -50,6 +50,6 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- quote:start -->
 
-> 高度不够看到的都是问题，格局太小纠结的都是鸡毛蒜皮
+> 自动挡车手的人生只有悲欢，没有离合。
 
 <!-- quote:end -->
