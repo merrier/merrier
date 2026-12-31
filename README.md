@@ -30,7 +30,7 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- years:start -->
 
-[2025](https://merrier.wang/20251231/goodbye-2025.html) · [2024](https://merrier.wang/20241231/goodbye-2024.html) · [2023](https://merrier.wang/20231231/goodbye-2023.html) · [2022](https://merrier.wang/20221231/goodbye-2022.html) · [2021](https://merrier.wang/20211231/goodbye-2021.html) · [2020](https://merrier.wang/20201231/goodbye-2020.html) · [2019](https://merrier.wang/20191231/goodbye-2019.html) · [2018](https://merrier.wang/20181231/goodbye-2018.html) · [2017](https://merrier.wang/20171231/goodbye-2017.html)
+[2026](https://merrier.wang/20261231/goodbye-2026.html) · [2025](https://merrier.wang/20251231/goodbye-2025.html) · [2024](https://merrier.wang/20241231/goodbye-2024.html) · [2023](https://merrier.wang/20231231/goodbye-2023.html) · [2022](https://merrier.wang/20221231/goodbye-2022.html) · [2021](https://merrier.wang/20211231/goodbye-2021.html) · [2020](https://merrier.wang/20201231/goodbye-2020.html) · [2019](https://merrier.wang/20191231/goodbye-2019.html) · [2018](https://merrier.wang/20181231/goodbye-2018.html) · [2017](https://merrier.wang/20171231/goodbye-2017.html)
 
 <!-- years:end -->
 
@@ -38,11 +38,11 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- posts:start -->
 
-- [万字长文，关于装修的那些事儿](https://merrier.wang/20220409/all-about-renovation.html)
-- [读书笔记-钱:7步创造终身收入](https://merrier.wang/20220312/money-master-the-game.html)
-- [读书笔记-投资最重要的事](https://merrier.wang/20220311/uncommon-sense-for-the-thoughtful-investor.html)
-- [读书笔记-财富自由之路](https://merrier.wang/20220311/the-road-to-wealth-and-freedom.html)
-- [读书笔记-指数基金投资指南](https://merrier.wang/20220311/index-fund-investment-guide.html)
+- [为了一个功能，我放弃了小宇宙](https://merrier.wang/20261228/xiaoyuzhou-autoplay.html)
+- [陈赫这两个字，值多少钱](https://merrier.wang/20261224/chen-he-hotpot.html)
+- [AI 时代什么是稀缺的](https://merrier.wang/20261221/whats-scarce-in-the-ai-era.html)
+- [为什么总是被霸凌的人要躲？](https://merrier.wang/20261217/why-victims-hide.html)
+- [我为什么喜欢骑电动车](https://merrier.wang/20261215/why-i-ride-electric.html)
 
 <!-- posts:end -->
 
@@ -50,6 +50,6 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- quote:start -->
 
-> 自动挡车手的人生只有悲欢，没有离合。
+> 愿我一生欢喜，不为世俗所及
 
 <!-- quote:end -->
