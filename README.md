@@ -50,6 +50,6 @@ I’m **Merrier**, a senior frontend engineer at ByteDance in Beijing. I work mo
 
 <!-- quote:start -->
 
-> 愿我一生欢喜，不为世俗所及
+> 向死而生，活到淋漓
 
 <!-- quote:end -->
